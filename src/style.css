@@ -1,0 +1,6 @@
+.box1, .showBtn{
+    transition: all 0.3s ease-in-out;
+}
+img.w-full.h-full.object-cover{
+    height: 100vh;
+}

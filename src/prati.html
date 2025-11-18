@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body class="bg-gray-50">
+
+<!-- MOBILE NAVBAR -->
+<div class="flex items-center justify-between md:hidden px-4 py-3 bg-white border-b">
+
+  <!-- LOGO (Left) -->
+  <div class="flex items-center">
+    <img src="https://dummyimage.com/100x40/000/fff&text=Logo" alt="Logo" class="h-8">
+  </div>
+
+  <!-- ICONS (Right) -->
+  <div class="flex items-center gap-5 text-gray-700 text-lg">
+    <a href="#" class="hover:text-blue-600">
+      <i class="fa-solid fa-magnifying-glass"></i>
+    </a>
+    <a href="#" class="hover:text-blue-600">
+      <i class="fa-regular fa-heart"></i>
+    </a>
+    <button id="menu-toggle" class="hover:text-blue-600 focus:outline-none">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+  </div>
+</div>
+
+<!-- DROPDOWN MENU (Right-aligned) -->
+<div id="mobile-menu" class="md:hidden hidden bg-white border-t border-gray-200">
+  <ul class="flex flex-col items-end pr-6 py-4 space-y-3 text-gray-700 font-medium">
+    <li><a href="#" class="hover:text-blue-600">Home</a></li>
+    <li><a href="#" class="hover:text-blue-600">Category</a></li>
+    <li><a href="#" class="hover:text-blue-600">Product</a></li>
+    <li><a href="#" class="hover:text-blue-600">Seasonal</a></li>
+    <li><a href="#" class="hover:text-blue-600">About Us</a></li>
+    <li><a href="#" class="hover:text-blue-600">Blog/Lookbook</a></li>
+    <li><a href="#" class="hover:text-blue-600">FAQ & Returns</a></li>
+  </ul>
+</div>
+
+<!-- SCRIPT TO TOGGLE MENU -->
+<script>
+  const toggleBtn = document.getElementById('menu-toggle');
+  const mobileMenu = document.getElementById('mobile-menu');
+
+  toggleBtn.addEventListener('click', () => {
+    mobileMenu.classList.toggle('hidden');
+  });
+</script>
+
+</body>
+</html>
